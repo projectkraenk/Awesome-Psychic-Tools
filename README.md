@@ -131,6 +131,7 @@ Platforms for natal charts, horoscopes, and numerological analysis.
 - [Ceerly](https://ceerly.com) - Tarot, astrology, palmistry, numerology, dream work, and soulmate drawing.
 - [Omniscient Insight](https://omniscientinsight.com) - Tarot interpretation, soul blueprint, numerology, and astrology.
 - [Web Gematria Toolkit](https://chromewebstore.google.com/detail/web-gematria-toolkit) - Chrome extension for calculating gematria values in Latin, Greek, and Hebrew.
+- [QimenMind (Qimen Dunjia Calculator)](https://www.qimenmind.com/en) - Free browser-based Qimen Dunjia hour-chart calculator (rotating-plate Chai Bu method, Beijing Time UTC+8) with Nine Palaces breakdown and an ad-free embeddable chart widget.
 
 ---
 
