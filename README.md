@@ -97,6 +97,8 @@ Live consultation marketplaces connecting users with vetted psychic advisors.
 
 Dedicated tarot apps and websites.
 
+- [Tarot Reading: Cards & Draws](https://z-ax.com/tarot/) - Android tarot app with daily draws, classic spreads, and upright and reversed meanings for 78 cards. The site also offers free browser readings.
+
 - [Labyrinthos](https://labyrinthos.co) - "Tarot school in app form"; all decks free; tutorials and readings. *(iOS/Android)*
 - [Golden Thread Tarot](https://goldenthreadtarot.com) - Minimalist digital tarot with daily draws and pattern tracking.
 - [Lotus Tarot](https://www.lotustarot.com) - Celtic Cross specialist with thoughtful positional interpretations.
